@@ -2,8 +2,8 @@
 
 Copyright (c) 2026 Coquina Technologies LLC. The people below made the game; the company holds its copyright.
 
-Working German Board Game's code is under the PolyForm Noncommercial License 1.0.0 (see `LICENSE`), its own art, models,
-music and sounds under CC BY-NC-SA 4.0 (see `LICENSE-ART.md`). Everything below is either ours (made by or for
+Working German Board Game's code is all rights reserved (see `LICENSE`), its own art, models,
+music and sounds are all rights reserved with a fan content permission (see `LICENSE-ART.md`). Everything below is either ours (made by or for
 Mauro DiBenedetto) or used under the licence named. Art files are in `app/src/main/res/drawable-nodpi/`
 unless another path is given.
 

@@ -24,8 +24,8 @@ The game moved to its own site. This page only points there and keeps the Androi
 
 ## Licences and trademarks
 
-The app's code, art and audio belong to Coquina Technologies LLC: code under the PolyForm Noncommercial License 1.0.0
-([LICENSE](LICENSE)), art and audio under CC BY-NC-SA 4.0 ([LICENSE-ART.md](LICENSE-ART.md)). Third-party parts are
+The app's code, art and audio belong to Coquina Technologies LLC: all rights reserved ([LICENSE](LICENSE)), with a
+fan content permission for screenshots, videos and streams ([LICENSE-ART.md](LICENSE-ART.md)). Third-party parts are
 listed in [CREDITS.md](CREDITS.md), with their licence texts in [docs/licenses](docs/licenses).
 
 Working German Board Game is an original, independent game. It is not affiliated with, endorsed by or sponsored by
